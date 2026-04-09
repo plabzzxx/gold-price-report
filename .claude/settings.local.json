@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/fetch_gold_panels.py --format md)",
+      "Bash(clawhub publish:*)",
+      "Bash(clawhub inspect:*)",
+      "Bash(clawhub skill:*)",
+      "Bash(clawhub explore:*)",
+      "Bash(clawhub whoami:*)",
+      "Bash(clawhub list:*)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)"
+    ]
+  }
+}
